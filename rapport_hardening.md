@@ -44,7 +44,7 @@ Le script s'exécute avec succès, crée l'archive compressée de `/etc`, sauveg
 ### 4.1 Index de Durcissement Initial
 Lors de notre premier scan complet de la machine virtuelle avec Lynis, nous avons obtenu le score de sécurité suivant :
 
-> 📸 **CAPTURE D'ÉCRAN : Hardening Index Initial** > *[tp2-2]*
+> 📸 **CAPTURE D'ÉCRAN : [lynis-score.png]**
 
 ### 4.2 Résolution de 3 suggestions de sécurité faites par Lynis
 Pour améliorer la sécurité du serveur, nous avons appliqué les corrections réelles suivantes :
